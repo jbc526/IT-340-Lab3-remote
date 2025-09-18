@@ -1,0 +1,31 @@
+commit 4d22bb31a7edadb9bf2905195061d7e559eccbc1
+Author: Jether Cruz <jbc5@njit.edu>
+Date:   Thu Sep 18 16:55:46 2025 -0400
+
+    Revert "New file"
+    
+    This reverts commit f1c60959011b3d081c614651e91c0fad2fae8532.
+
+commit f1c60959011b3d081c614651e91c0fad2fae8532
+Author: Jether Cruz <jbc5@njit.edu>
+Date:   Thu Sep 18 16:53:44 2025 -0400
+
+    New file
+
+commit 9c207304ae96e3d9d77b892875ab6ced3e613f4b
+Author: Jether Cruz <jbc5@njit.edu>
+Date:   Thu Sep 18 16:51:13 2025 -0400
+
+    Adding to part 7. Edited hostname
+
+commit ba18aa5599485f934f181a63d46221937b92f180
+Author: Jether Cruz <jbc5@njit.edu>
+Date:   Thu Sep 18 12:50:57 2025 -0400
+
+    Added message
+
+commit 67231f1f192cd51a8042386048a63dd44bcd723c
+Author: Jether Cruz <jbc5@njit.edu>
+Date:   Thu Sep 18 12:45:47 2025 -0400
+
+    Initial Commit
